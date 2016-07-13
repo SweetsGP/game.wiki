@@ -1,0 +1,2 @@
+- [Home](https://github.com/SweetsGP/game/wiki)
+ - [How to use git](https://github.com/SweetsGP/game/wiki/How-to-use-git-for-this-project)
